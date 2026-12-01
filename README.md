@@ -6,7 +6,7 @@
 
 Smooth scroll · scroll animations · 3D backgrounds · copy-paste components
 
-[Lenis](#1-lenis) · [GSAP](#2-gsap) · [Vanta.js](#3-vantajs) · [React Bits](#4-react-bits) · [Bonus](#bonus-picks) · [Credits](#credits)
+[Lenis](#1-lenis) · [GSAP](#2-gsap) · [Vanta.js](#3-vantajs) · [React Bits](#4-react-bits) · [Bonus](#bonus-picks) · [Redesign with Claude](#redesign-your-site-with-claude) · [Credits](#credits)
 
 </div>
 
@@ -129,6 +129,18 @@ Lightweight JavaScript animation engine.<br><br>
 </td>
 </tr>
 </table>
+
+---
+
+## Redesign your site with Claude
+
+Don't want to wire these up by hand? Give Claude the whole kit as its toolbox and let it redesign your site with you.
+
+1. Open **[PROMPT.md](PROMPT.md)** and copy the prompt.
+2. Fill in the three lines at the top: what your site is, your stack, and the feeling you want.
+3. Paste it into Claude. [Claude Code](https://claude.com/claude-code) inside your project folder works best; on claude.ai, attach or paste your code.
+
+Claude will look at your site first, propose a section-by-section plan, then build it using Lenis, GSAP, Vanta and React Bits where each one fits. The prompt tells it to fix the design before adding motion, keep the page fast, respect reduced-motion settings, and credit the libraries it uses.
 
 ---
 
